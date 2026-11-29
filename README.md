@@ -40,7 +40,7 @@ On top of **[unist][]** and its implementations sits the rest of
 * [unified](https://github.com/unifiedjs/unified) ⭐ 5,054 | 🐛 1 | 🌐 JavaScript | 📅 2026-10-03 - Ecosystem.
 * [mdast](https://github.com/syntax-tree/mdast) ⭐ 1,489 | 🐛 0 | 📅 2026-02-04 - **mdast** (markdown) specification.
 * [unist](https://github.com/syntax-tree/unist) ⭐ 1,015 | 🐛 0 | 📅 2026-06-01 - **unist** specification.
-* [hast](https://github.com/syntax-tree/hast) ⭐ 913 | 🐛 0 | 📅 2025-02-17 - **hast** (HTML) specification.
+* [hast](https://github.com/syntax-tree/hast) ⭐ 914 | 🐛 0 | 📅 2025-02-17 - **hast** (HTML) specification.
 * [nlcst](https://github.com/syntax-tree/nlcst) ⭐ 233 | 🐛 0 | 📅 2024-10-04 - **nlcst** (prose) specification.
 * [xast](https://github.com/syntax-tree/xast) ⭐ 94 | 🐛 0 | 📅 2024-10-04 - **xast** (XML) specification.
 * [esast](https://github.com/syntax-tree/esast) ⭐ 59 | 🐛 0 | 📅 2024-10-04 - **esast** (JS) specification.
@@ -78,7 +78,7 @@ On top of **[unist][]** and its implementations sits the rest of
 ## hast utilities
 
 * [hastscript](https://github.com/syntax-tree/hastscript) ⭐ 200 | 🐛 0 | 🌐 JavaScript | 📅 2026-11-06 - Create trees with a nice syntax.
-* [hast-util-to-html](https://github.com/syntax-tree/hast-util-to-html) ⭐ 119 | 🐛 0 | 🌐 JavaScript | 📅 2026-11-18 - Transform to an HTML string.
+* [hast-util-to-html](https://github.com/syntax-tree/hast-util-to-html) ⭐ 121 | 🐛 0 | 🌐 JavaScript | 📅 2026-11-18 - Transform to an HTML string.
 * [hast-util-to-jsx-runtime](https://github.com/syntax-tree/hast-util-to-jsx-runtime) ⭐ 92 | 🐛 1 | 🌐 JavaScript | 📅 2026-11-20 - Transform to preact, react, solid, svelte, vue, etc.
 * [hast-util-sanitize](https://github.com/syntax-tree/hast-util-sanitize) ⭐ 60 | 🐛 2 | 🌐 JavaScript | 📅 2024-10-25 - Sanitize a tree.
 * [hast-util-to-mdast](https://github.com/syntax-tree/hast-util-to-mdast) ⭐ 44 | 🐛 0 | 🌐 JavaScript | 📅 2026-11-20 - Transform to mdast.
@@ -94,7 +94,7 @@ On top of **[unist][]** and its implementations sits the rest of
 * [hast-util-has-property](https://github.com/syntax-tree/hast-util-has-property) ⭐ 1 | 🐛 0 | 🌐 JavaScript | 📅 2023-08-01 - Check if a node has a property.
 * [hast-util-assert](https://github.com/syntax-tree/hast-util-assert) ⭐ 1 | 🐛 0 | 🌐 JavaScript | 📅 2023-08-01 - Assert nodes.
 
-[Find more utilities »](https://github.com/syntax-tree/hast#list-of-utilities) ⭐ 913 | 🐛 0 | 📅 2025-02-17
+[Find more utilities »](https://github.com/syntax-tree/hast#list-of-utilities) ⭐ 914 | 🐛 0 | 📅 2025-02-17
 
 ## xast utilities
 
@@ -166,4 +166,4 @@ On top of **[unist][]** and its implementations sits the rest of
 
 ***
 
-> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-11-28._
+> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-11-29._

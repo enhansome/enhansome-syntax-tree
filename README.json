@@ -109,7 +109,7 @@
             "open_issues": 0,
             "owner": "syntax-tree",
             "repo": "hast",
-            "stars": 913,
+            "stars": 914,
             "topics": [
               "ast",
               "html",
@@ -841,7 +841,7 @@
             "open_issues": 0,
             "owner": "syntax-tree",
             "repo": "hast-util-to-html",
-            "stars": 119,
+            "stars": 121,
             "topics": [
               "hast",
               "hast-util",
@@ -1284,7 +1284,7 @@
             "open_issues": 0,
             "owner": "syntax-tree",
             "repo": "hast",
-            "stars": 913,
+            "stars": 914,
             "topics": [
               "ast",
               "html",
@@ -1952,7 +1952,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-28T19:08:59.288Z",
+    "last_updated": "2026-11-29T19:33:41.576Z",
     "original_repository_info": {
       "archived": false,
       "description": "Curated list of awesome syntax-tree, unist, hast, xast, mdast, esast, nlcst resources",
